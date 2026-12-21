@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /annuaire/34/contact.vcf
+---
+{%- if site.data.annuaire_statuts["34"].actif == true -%}{%- include annuaire-2026/34.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}
