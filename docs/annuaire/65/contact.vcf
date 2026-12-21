@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /annuaire/65/contact.vcf
+---
+{%- if site.data.annuaire_statuts["65"].actif == true -%}{%- include annuaire-2026/65.vcf -%}{%- else -%}Contact indisponible / Contact unavailable{%- endif -%}
