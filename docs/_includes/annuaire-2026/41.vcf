@@ -1,7 +1,11 @@
 BEGIN:VCARD
 VERSION:3.0
-N:;Garden's coiffure;;;
-FN:Garden's coiffure
-ORG:Garden's coiffure
+N:;ALNA SALON;;;
+FN:ALNA SALON
+ORG:ALNA SALON
 ADR;TYPE=WORK:;;15 place du Grand Jardin;Vence;;06140;
+TEL;TYPE=CELL:+33659146875
+TEL;TYPE=WORK,VOICE:+33493581043
+EMAIL;TYPE=WORK:morgane.lecouf@gmail.com
+URL:https://www.instagram.com/salon_alna/
 END:VCARD
