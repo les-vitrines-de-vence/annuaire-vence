@@ -1,8 +1,12 @@
 BEGIN:VCARD
 VERSION:3.0
-N:;Agnès Liborio Conseil;;;
-FN:Agnès Liborio Conseil
-ORG:Agnès Liborio Conseil
+N:;assuré.e · Agnès Liborio Conseil;;;
+FN:assuré.e · Agnès Liborio Conseil
+ORG:assuré.e · Agnès Liborio Conseil
 TEL;TYPE=WORK,VOICE:+33493242204
-ADR;TYPE=WORK:;;2 ave marcellin maurel;Vence;;;
+ADR;TYPE=WORK:;;2 avenue Marcellin Maurel;Vence;;06140;
+EMAIL;TYPE=INTERNET,WORK:contact@assure-e.fr
+URL:https://assuree.fr/
+URL:https://www.facebook.com/agnesliborioconseil/
+URL:https://www.instagram.com/agnes_liborio_conseil/
 END:VCARD
